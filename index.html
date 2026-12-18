@@ -43,9 +43,21 @@
             exporting your cut. Quiet UI, real Rust render engine, nothing in the cloud.
           </p>
           <div class="hero-actions">
-            <a class="button button-dark" href="#whats-new">See what’s new</a>
+            <button
+              class="button button-dark download-button"
+              type="button"
+              data-installer-url="downloads/Cutline_0.4.0_x64-setup.exe.b64"
+              data-installer-name="Cutline_0.4.0_x64-setup.exe"
+            >
+              <span aria-hidden="true">⬇️</span>
+              <span data-download-label>Download for Windows</span>
+            </button>
             <a class="button button-light" href="https://github.com/slax-software/cutline">View on GitHub</a>
           </div>
+          <p class="download-meta">
+            Windows 10 / 11 · x64 · 3.26 MiB ·
+            <code title="4633927D10724E6E28AC6366FE289D154B87C88181ED0D6968811F63AE99AB59">SHA-256 4633927D…99AB59</code>
+          </p>
           <div class="hero-stats">
             <div><span>Looks</span><strong>8 presets</strong></div>
             <div><span>Exports</span><strong>4 formats</strong></div>
@@ -197,8 +209,16 @@
           <h2>Make the cut.</h2>
           <p>Source, issues, and the 0.4.0 release notes are on GitHub.</p>
           <div class="hero-actions">
-            <a class="button button-light" href="https://github.com/slax-software/cutline">Open the repository</a>
-            <a class="button button-ghost-light" href="https://slax-software.github.io/">This site</a>
+            <button
+              class="button button-light download-button"
+              type="button"
+              data-installer-url="downloads/Cutline_0.4.0_x64-setup.exe.b64"
+              data-installer-name="Cutline_0.4.0_x64-setup.exe"
+            >
+              <span aria-hidden="true">⬇️</span>
+              <span data-download-label>Download installer</span>
+            </button>
+            <a class="button button-ghost-light" href="https://github.com/slax-software/cutline">Open the repository</a>
           </div>
         </div>
       </section>
@@ -216,5 +236,6 @@
         <span>MIT © 2026</span>
       </div>
     </footer>
+    <script src="download.js" defer></script>
   </body>
 </html>

@@ -193,6 +193,7 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 7px;
   min-height: 42px;
   padding: 0 18px;
   border: 1px solid var(--line-strong);
@@ -204,11 +205,32 @@ img {
   letter-spacing: 0.05em;
   text-decoration: none;
   text-transform: uppercase;
+  cursor: pointer;
   transition:
     background-color 140ms ease,
     border-color 140ms ease,
     color 140ms ease,
-    transform 140ms ease;
+    transform 140ms ease,
+    opacity 140ms ease;
+}
+
+.download-button:disabled {
+  opacity: 0.62;
+  cursor: wait;
+}
+
+.download-meta {
+  margin-top: 11px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.02em;
+}
+
+.download-meta code {
+  color: var(--ink);
+  font-family: inherit;
+  font-size: inherit;
 }
 
 .button:hover {
