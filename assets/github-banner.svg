@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="Cutline - focused cuts, real render">
+  <rect width="1280" height="420" rx="0" fill="#1b1c1f"/>
+  <rect x="60" y="54" width="1160" height="312" rx="24" fill="#202124" stroke="#34363a"/>
+  <circle cx="88" cy="82" r="6" fill="#ff5f57"/>
+  <circle cx="108" cy="82" r="6" fill="#febc2e"/>
+  <circle cx="128" cy="82" r="6" fill="#28c840"/>
+  <text x="154" y="88" fill="#747570" font-family="Consolas, monospace" font-size="12">Cutline</text>
+  <text x="1138" y="88" fill="#747570" font-family="Consolas, monospace" font-size="12" text-anchor="end">v0.2.0</text>
+  <g transform="translate(110 142)">
+    <circle cx="96" cy="96" r="72" fill="none" stroke="#f4f2ed" stroke-width="25" stroke-linecap="round" stroke-dasharray="345 110" transform="rotate(42 96 96)"/>
+    <path d="M78 68 122 96 78 124Z" fill="#f4f2ed"/>
+    <path d="M154 70 190 108" stroke="#e96b58" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <text x="330" y="196" fill="#f4f2ed" font-family="Segoe UI, Helvetica, sans-serif" font-size="86" font-weight="700" letter-spacing="-4">CUTLINE</text>
+  <text x="334" y="246" fill="#a7a5a0" font-family="Georgia, serif" font-size="28" font-style="italic">Focused cuts. Real render.</text>
+  <text x="334" y="286" fill="#747570" font-family="Consolas, monospace" font-size="13" letter-spacing="1">RUST · TAURI · REACT · FFMPEG</text>
+  <g transform="translate(334 312)">
+    <rect width="96" height="28" rx="14" fill="#2d2e33" stroke="#3d4044"/>
+    <text x="48" y="19" fill="#d6d3cc" font-family="Consolas, monospace" font-size="10" text-anchor="middle">WINDOWS</text>
+    <rect x="106" width="92" height="28" rx="14" fill="#e96b58"/>
+    <text x="152" y="19" fill="#1d0d09" font-family="Consolas, monospace" font-size="10" text-anchor="middle">0.2.0</text>
+  </g>
+  <g transform="translate(820 146)">
+    <rect width="340" height="168" rx="14" fill="#17181a" stroke="#34363a"/>
+    <text x="18" y="26" fill="#747570" font-family="Consolas, monospace" font-size="10">SEQUENCE 01</text>
+    <text x="322" y="26" fill="#747570" font-family="Consolas, monospace" font-size="10" text-anchor="end">00:01:24</text>
+    <g transform="translate(0 42)">
+      <rect width="340" height="24" fill="#141517"/>
+      <path d="M26 18v6M86 18v6M146 18v6M206 18v6M266 18v6M326 18v6" stroke="#33363a"/>
+    </g>
+    <g transform="translate(16 82)">
+      <rect width="142" height="44" rx="6" fill="#3b3030" stroke="#e96b58"/>
+      <text x="9" y="17" fill="#f4f2ed" font-family="Segoe UI, sans-serif" font-size="10">intro.mp4</text>
+      <text x="9" y="33" fill="#b6a49f" font-family="Consolas, monospace" font-size="8">1.25× · Cinematic</text>
+      <path d="M0 44V33c16-11 25 8 41-5s26 7 42-2 19 5 29 3v15Z" fill="#e96b58" opacity=".25"/>
+    </g>
+    <g transform="translate(164 82)">
+      <rect width="106" height="44" rx="6" fill="#2b3637" stroke="#4d6466"/>
+      <text x="9" y="17" fill="#f4f2ed" font-family="Segoe UI, sans-serif" font-size="10">b-roll.mov</text>
+      <text x="9" y="33" fill="#9fb1af" font-family="Consolas, monospace" font-size="8">1.0× · Cool</text>
+    </g>
+    <g transform="translate(276 82)">
+      <rect width="48" height="44" rx="6" fill="#3b3830" stroke="#9a8e7e"/>
+    </g>
+    <path d="M185 60v80" stroke="#e96b58" stroke-width="2"/>
+    <path d="M179 52h12l-6 10Z" fill="#e96b58"/>
+  </g>
+</svg>

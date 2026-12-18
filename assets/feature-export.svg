@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Cutline export formats and render progress">
+  <rect width="800" height="500" rx="24" fill="#1b1c1f"/>
+  <text x="44" y="54" fill="#8d8b85" font-family="Consolas, monospace" font-size="12" letter-spacing="3">EXPORT</text>
+  <text x="44" y="84" fill="#f4f2ed" font-family="Segoe UI, Helvetica, sans-serif" font-size="24" font-weight="600">One cut. Many boxes.</text>
+  <g transform="translate(44 112)" font-family="Segoe UI, Helvetica, sans-serif">
+    <g>
+      <rect width="340" height="108" rx="12" fill="#26272b" stroke="#3b4146"/>
+      <rect x="18" y="22" width="42" height="42" rx="10" fill="#e96b58"/>
+      <path d="M34 36l16 7-16 7Z" fill="#1d0d09"/>
+      <text x="76" y="40" fill="#f4f2ed" font-size="17" font-weight="600">MP4</text>
+      <text x="76" y="60" fill="#9e9b94" font-size="11">H.264 · AAC · universal</text>
+      <text x="316" y="36" fill="#8bc69a" font-size="16" text-anchor="end">✓</text>
+    </g>
+    <g transform="translate(372 0)">
+      <rect width="340" height="108" rx="12" fill="#26272b" stroke="#3b4146"/>
+      <rect x="18" y="22" width="42" height="42" rx="10" fill="#7f9da5"/>
+      <path d="M34 36l16 7-16 7Z" fill="#102126"/>
+      <text x="76" y="40" fill="#f4f2ed" font-size="17" font-weight="600">MOV</text>
+      <text x="76" y="60" fill="#9e9b94" font-size="11">H.264 · AAC · editing</text>
+      <text x="316" y="36" fill="#8bc69a" font-size="16" text-anchor="end">✓</text>
+    </g>
+    <g transform="translate(0 126)">
+      <rect width="340" height="108" rx="12" fill="#26272b" stroke="#3b4146"/>
+      <rect x="18" y="22" width="42" height="42" rx="10" fill="#9a8e7e"/>
+      <path d="M34 36l16 7-16 7Z" fill="#231c13"/>
+      <text x="76" y="40" fill="#f4f2ed" font-size="17" font-weight="600">MKV</text>
+      <text x="76" y="60" fill="#9e9b94" font-size="11">H.264 · AAC · archive</text>
+      <text x="316" y="36" fill="#8bc69a" font-size="16" text-anchor="end">✓</text>
+    </g>
+    <g transform="translate(372 126)">
+      <rect width="340" height="108" rx="12" fill="#26272b" stroke="#3b4146"/>
+      <rect x="18" y="22" width="42" height="42" rx="10" fill="#b24a5b"/>
+      <path d="M34 36l16 7-16 7Z" fill="#250b10"/>
+      <text x="76" y="40" fill="#f4f2ed" font-size="17" font-weight="600">WebM</text>
+      <text x="76" y="60" fill="#9e9b94" font-size="11">VP9 · Opus · web</text>
+      <text x="316" y="36" fill="#8bc69a" font-size="16" text-anchor="end">✓</text>
+    </g>
+  </g>
+  <g transform="translate(44 408)">
+    <text x="0" y="0" fill="#8d8b85" font-family="Consolas, monospace" font-size="10" letter-spacing="2">RENDER</text>
+    <rect x="90" y="-7" width="606" height="5" rx="2.5" fill="#3b3d41"/>
+    <rect x="90" y="-7" width="472" height="5" rx="2.5" fill="#e96b58"/>
+    <text x="706" y="0" fill="#c8c5be" font-family="Consolas, monospace" font-size="10" text-anchor="end">78%</text>
+    <text x="90" y="24" fill="#747570" font-family="Consolas, monospace" font-size="9">x264 veryfast · 1080p · target/debug/bundle/nsis</text>
+  </g>
+</svg>

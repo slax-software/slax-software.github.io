@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Cutline timeline with speed, fades and clip actions">
+  <rect width="800" height="500" rx="24" fill="#1b1c1f"/>
+  <text x="44" y="54" fill="#8d8b85" font-family="Consolas, monospace" font-size="12" letter-spacing="3">TIMELINE</text>
+  <text x="44" y="84" fill="#f4f2ed" font-family="Segoe UI, Helvetica, sans-serif" font-size="24" font-weight="600">Move fast. Stay precise.</text>
+  <g transform="translate(44 112)">
+    <rect width="712" height="250" rx="14" fill="#202124" stroke="#34363a"/>
+    <rect x="1" y="1" width="710" height="35" rx="13" fill="#26272b"/>
+    <circle cx="22" cy="18" r="5" fill="#ff5f57"/><circle cx="39" cy="18" r="5" fill="#febc2e"/><circle cx="56" cy="18" r="5" fill="#28c840"/>
+    <text x="90" y="22" fill="#a7a5a0" font-family="Consolas, monospace" font-size="10">SEQUENCE 01</text>
+    <text x="650" y="22" fill="#747570" font-family="Consolas, monospace" font-size="10">00:01:24:06</text>
+    <g transform="translate(0 48)">
+      <rect width="712" height="30" fill="#17181a"/>
+      <g fill="#5d5f5c" font-family="Consolas, monospace" font-size="8">
+        <text x="18" y="19">0:00</text><text x="138" y="19">0:01</text><text x="258" y="19">0:02</text><text x="378" y="19">0:03</text><text x="498" y="19">0:04</text><text x="618" y="19">0:05</text>
+      </g>
+      <g stroke="#2c2f32"><path d="M16 22v8M136 22v8M256 22v8M376 22v8M496 22v8M616 22v8"/></g>
+    </g>
+    <g transform="translate(16 92)">
+      <rect width="236" height="72" rx="7" fill="#3b3030" stroke="#e96b58"/>
+      <rect width="236" height="72" rx="7" fill="url(#waves)" opacity=".45"/>
+      <text x="12" y="22" fill="#f4f2ed" font-family="Segoe UI, sans-serif" font-size="11">intro.mp4</text>
+      <text x="12" y="58" fill="#b6a49f" font-family="Consolas, monospace" font-size="9">1.25× · Cinematic</text>
+      <path d="M0 72V52C30 30 46 66 70 46s40 8 62-8 42 16 64 0 26 8 40 6V72Z" fill="#e96b58" opacity=".22"/>
+      <path d="M0 0h30L0 32Z" fill="#0b0d0e" opacity=".45"/>
+      <path d="M236 0h-30l30 32Z" fill="#0b0d0e" opacity=".45"/>
+      <rect x="0" width="7" height="72" fill="#e96b58" opacity=".8"/>
+      <rect x="229" width="7" height="72" fill="#e96b58" opacity=".8"/>
+    </g>
+    <g transform="translate(256 92)">
+      <rect width="184" height="72" rx="7" fill="#2b3637" stroke="#4d6466"/>
+      <text x="12" y="22" fill="#f4f2ed" font-family="Segoe UI, sans-serif" font-size="11">b-roll.mov</text>
+      <text x="12" y="58" fill="#9fb1af" font-family="Consolas, monospace" font-size="9">1.0× · Cool</text>
+      <path d="M0 72V56C30 36 52 62 80 42s44 16 72-6 24 10 32 8V72Z" fill="#6a8a92" opacity=".24"/>
+    </g>
+    <g transform="translate(444 92)">
+      <rect width="252" height="72" rx="7" fill="#3b3830" stroke="#9a8e7e"/>
+      <text x="12" y="22" fill="#f4f2ed" font-family="Segoe UI, sans-serif" font-size="11">outro.webm</text>
+      <text x="12" y="58" fill="#c2b6a6" font-family="Consolas, monospace" font-size="9">0.75× · Faded</text>
+      <path d="M0 72V48C40 30 64 64 100 38s52 16 88-4 44 12 64 8V72Z" fill="#b7a68f" opacity=".22"/>
+    </g>
+    <g transform="translate(322 174)">
+      <rect width="88" height="27" rx="13" fill="#33353a" stroke="#4b4e53"/>
+      <text x="14" y="18" fill="#d6d3cc" font-family="Consolas, monospace" font-size="9">SNAP ON</text>
+    </g>
+    <path d="M456 118v96" stroke="#e96b58" stroke-width="2"/>
+    <path d="M450 110h12l-6 10Z" fill="#e96b58"/>
+    <text x="466" y="160" fill="#e96b58" font-family="Consolas, monospace" font-size="9">00:02:04</text>
+  </g>
+  <defs>
+    <linearGradient id="waves" x1="0" x2="1">
+      <stop stop-color="#e96b58" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#e96b58" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

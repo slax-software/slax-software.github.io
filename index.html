@@ -5,24 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Cutline is a focused desktop video editor for Windows, built with Rust, Tauri, React and FFmpeg."
+      content="Cutline 0.3.0 is a focused desktop video editor with looks, speed, fades, audio controls, and real Rust-powered export."
     />
-    <meta name="theme-color" content="#f0ece2" />
-    <title>Cutline — cut to the good part</title>
+    <meta name="theme-color" content="#f2eee5" />
+    <title>Cutline 0.3.0 — the cut, but make it feel good</title>
     <link rel="icon" type="image/svg+xml" href="assets/cutline-icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Cutline home">
         <img src="assets/cutline-icon.svg" alt="" />
-        <span>CUTLINE</span>
+        <span>Cutline</span>
+        <em>0.3.0</em>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#features">Features</a>
-        <a href="#workflow">Workflow</a>
+        <a href="#whats-new">What’s new</a>
+        <a href="#details">Details</a>
         <a href="#stack">Stack</a>
-        <a href="#build">Build</a>
         <a class="nav-github" href="https://github.com/slax-software/cutline">GitHub ↗</a>
       </nav>
     </header>
@@ -30,186 +36,159 @@
     <main id="top">
       <section class="hero">
         <div class="hero-copy">
-          <p class="kicker">Windows desktop video editor · Rust</p>
-          <h1>Cut to<br /><em>the good part.</em></h1>
+          <p class="pill"><span></span> New in 0.3.0 · macOS-inspired redesign + more</p>
+          <h1>A video editor that feels <em>at home.</em></h1>
           <p class="lede">
-            Cutline is a focused, local-first video editor for trimming, splitting, arranging,
-            previewing and exporting clips. No cloud. No timeline sprawl. No AI voice.
+            Cutline is a focused desktop editor for trimming, grading, speeding up, fading, and
+            exporting your cut. Quiet UI, real Rust render engine, nothing in the cloud.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#build">Build locally</a>
-            <a class="button button-ghost" href="https://github.com/slax-software/cutline">View source</a>
+            <a class="button button-dark" href="#whats-new">See what’s new</a>
+            <a class="button button-light" href="https://github.com/slax-software/cutline">View on GitHub</a>
           </div>
-          <dl class="hero-stats">
-            <div>
-              <dt>Engine</dt>
-              <dd>Rust + FFmpeg</dd>
-            </div>
-            <div>
-              <dt>Interface</dt>
-              <dd>Minimal, single-track</dd>
-            </div>
-            <div>
-              <dt>Data</dt>
-              <dd>Stays on your machine</dd>
-            </div>
-          </dl>
+          <div class="hero-stats">
+            <div><span>Looks</span><strong>8 presets</strong></div>
+            <div><span>Exports</span><strong>4 formats</strong></div>
+            <div><span>Engine</span><strong>Rust + FFmpeg</strong></div>
+          </div>
         </div>
 
         <div class="hero-visual">
-          <figure class="app-shot">
+          <div class="window">
+            <div class="window-bar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <strong>Cutline</strong>
+              <em>v0.3.0</em>
+            </div>
             <img
               src="assets/cutline-ui.svg"
-              alt="Cutline editor showing a media library, video preview, inspector and timeline"
+              alt="Cutline editor with a macOS-style window, media library, preview, inspector and timeline"
             />
-            <figcaption>Single-track timeline · local media · real export</figcaption>
-          </figure>
-          <div class="timeline-motif" aria-hidden="true">
-            <span class="timeline-label">SEQUENCE 01</span>
-            <div class="timeline-clips">
-              <span class="timeline-clip clip-a"></span>
-              <span class="timeline-clip clip-b"></span>
-              <span class="timeline-clip clip-c"></span>
-              <span class="timeline-clip clip-d"></span>
-            </div>
-            <span class="timeline-playhead"></span>
-            <span class="timeline-time">00:00:07:12</span>
           </div>
+          <span class="float-chip chip-a">🎨 8 looks</span>
+          <span class="float-chip chip-b">⚡ 0.5×–2× speed</span>
+          <span class="float-chip chip-c">📦 MP4 · MOV · MKV · WebM</span>
         </div>
       </section>
 
-      <section class="statement">
-        <p>
-          <span>A cutter,</span>
-          not a studio.
-        </p>
-        <p class="statement-note">
-          Cutline does one job: turn a pile of clips into a clean sequence. It is intentionally
-          small, fast to learn, and honest about its scope.
-        </p>
-      </section>
+      <div class="marquee" aria-hidden="true">
+        <div>
+          <span>TRIM ✂️</span><span>SPLIT ⚡</span><span>GRADE 🎨</span><span>FADE 🌗</span
+          ><span>SPEED 🏃</span><span>AUDIO 🔊</span><span>EXPORT 📦</span><span>REPEAT ↻</span>
+          <span>TRIM ✂️</span><span>SPLIT ⚡</span><span>GRADE 🎨</span><span>FADE 🌗</span
+          ><span>SPEED 🏃</span><span>AUDIO 🔊</span><span>EXPORT 📦</span><span>REPEAT ↻</span>
+        </div>
+      </div>
 
-      <section id="features" class="section features">
+      <section id="whats-new" class="section">
         <div class="section-heading">
-          <p class="kicker">What it does</p>
-          <h2>Four things, done properly.</h2>
-        </div>
-        <div class="feature-grid">
-          <article class="feature">
-            <span class="feature-index">01</span>
-            <h3>Bring in the footage</h3>
-            <p>
-              Native file picker, drag-and-drop, and command-line file opening. Read duration and
-              resolution, build a thumbnail, and keep every source file in place.
-            </p>
-          </article>
-          <article class="feature">
-            <span class="feature-index">02</span>
-            <h3>Shape the cut</h3>
-            <p>
-              Trim with handles or exact time fields. Split at the playhead. Reorder, duplicate and
-              delete. Grade a clip, change its speed, fade it, or balance its audio.
-            </p>
-          </article>
-          <article class="feature">
-            <span class="feature-index">03</span>
-            <h3>See the sequence</h3>
-            <p>
-              Preview plays the assembled timeline with the active look, speed, fade, and audio.
-              Scrub, step frames, and inspect source and timeline timecodes.
-            </p>
-          </article>
-          <article class="feature">
-            <span class="feature-index">04</span>
-            <h3>Render for real</h3>
-            <p>
-              The Rust backend builds an FFmpeg filter graph, normalizes every clip, generates
-              silence where needed, concatenates, and encodes MP4, MOV, MKV, or WebM.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section id="workflow" class="section workflow">
-        <div class="section-heading">
-          <p class="kicker">Workflow</p>
-          <h2>Import. Arrange. Export.</h2>
-        </div>
-        <ol class="workflow-list">
-          <li>
-            <span>01</span>
-            <div>
-              <h3>Import</h3>
-              <p>Choose local video files or drop them on the window. Everything stays local.</p>
-            </div>
-          </li>
-          <li>
-            <span>02</span>
-            <div>
-              <h3>Arrange</h3>
-              <p>Add clips to the sequence, trim the ends, split, and drag into order.</p>
-            </div>
-          </li>
-          <li>
-            <span>03</span>
-            <div>
-              <h3>Export</h3>
-              <p>Pick a resolution, frame rate, quality and output path. FFmpeg does the render.</p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <section id="stack" class="section stack-section">
-        <div class="section-heading">
-          <p class="kicker">Under the hood</p>
-          <h2>Small surface. Real machinery.</h2>
-        </div>
-        <div class="stack-grid">
-          <div class="stack-item">
-            <span>Rust</span>
-            <p>Export planning, audio probing, process control, project storage and window runtime.</p>
-          </div>
-          <div class="stack-item">
-            <span>Tauri 2</span>
-            <p>A native Windows shell around a small WebView interface.</p>
-          </div>
-          <div class="stack-item">
-            <span>React + TypeScript</span>
-            <p>Timeline state, undo history, preview sequencing and the minimal editor UI.</p>
-          </div>
-          <div class="stack-item">
-            <span>FFmpeg</span>
-            <p>Codec support and the actual encode. Downloaded once if it is not already installed.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="build" class="build-section">
-        <div class="build-copy">
-          <p class="kicker">Run it yourself</p>
-          <h2>Two commands.<br />One local app.</h2>
+          <p class="eyebrow">✨ The update</p>
+          <h2>More ways to make the cut <em>yours.</em></h2>
           <p>
-            You need Rust with the MSVC target, Visual Studio Build Tools, Node.js 20+ and the
-            WebView2 runtime. The first export may download FFmpeg.
+            Cutline 0.3.0 is a real editing pass with a fresh coat of window chrome. Every effect
+            is previewed in the app and rendered by the same Rust export pipeline.
           </p>
-          <a class="button button-light" href="https://github.com/slax-software/cutline">
-            Open the repository
-          </a>
         </div>
-        <div class="build-terminal" aria-label="Build commands">
-          <div class="terminal-bar">
-            <span></span><span></span><span></span>
-            <strong>PowerShell</strong>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <img src="assets/feature-looks.svg" alt="Eight Cutline look presets" />
+            <div>
+              <span class="tag">🎨 Looks</span>
+              <h3>Eight ways to set the mood.</h3>
+              <p>
+                Cinematic, Warm, Cool, Mono, Noir, Vivid, Faded, and Natural. Then nudge
+                brightness, contrast, saturation, and vignette yourself.
+              </p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="assets/feature-timeline.svg" alt="Cutline timeline with clips, speed, fades and snapping" />
+            <div>
+              <span class="tag">⚡ Timeline</span>
+              <h3>Fast clips. Smooth moves.</h3>
+              <p>
+                0.5× to 2× speed, fade in/out, volume, mute, clip actions, clipboard shortcuts,
+                zoom-to-fit, and a timeline that follows the playhead.
+              </p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="assets/feature-export.svg" alt="Cutline export formats and progress" />
+            <div>
+              <span class="tag">📦 Export</span>
+              <h3>One cut. Many boxes.</h3>
+              <p>
+                Export MP4, MOV, MKV, or WebM. Pick 720p, 1080p, or your project size, then watch
+                real FFmpeg progress instead of a fake spinner.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="details" class="section section-details">
+        <div class="section-heading section-heading--compact">
+          <p class="eyebrow">🧲 The little things</p>
+          <h2>Small touches. Big difference.</h2>
+        </div>
+        <div class="detail-grid">
+          <article>
+            <span>🖱️</span>
+            <h3>Drag, drop, done.</h3>
+            <p>Drop a clip on the timeline. Drag clips to reorder. Right-click for actions.</p>
+          </article>
+          <article>
+            <span>⌨️</span>
+            <h3>Shortcuts that stay out of the way.</h3>
+            <p>Space, S, Delete, Ctrl+C/V, Ctrl+Shift+C/V, arrows, Home, End, and undo.</p>
+          </article>
+          <article>
+            <span>💾</span>
+            <h3>It remembers your project.</h3>
+            <p>Clips, trims, looks, and project settings autosave locally between sessions.</p>
+          </article>
+          <article>
+            <span>🔒</span>
+            <h3>Your footage stays yours.</h3>
+            <p>No account, no telemetry, no cloud upload. Video files stay where they live.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="stack" class="section section-stack">
+        <div class="stack-copy">
+          <p class="eyebrow">🧰 Built with</p>
+          <h2>Rust in the middle. <em>Zero magic.</em></h2>
+          <p>
+            The editor is a Tauri desktop app. The interface is React and TypeScript. Export
+            planning, audio probing, FFmpeg control, and project storage are Rust. FFmpeg does the
+            final encode.
+          </p>
+          <div class="stack-pills">
+            <span>🦀 Rust</span><span>🧩 Tauri 2</span><span>⚛️ React</span
+            ><span>🎞️ FFmpeg</span><span>🪟 Windows</span>
           </div>
-          <pre><code><span class="code-comment"># install frontend dependencies</span>
-npm install
+        </div>
+        <div class="stack-card">
+          <span class="stack-card__label">LOCAL-FIRST BY DEFAULT</span>
+          <strong>No cloud.<br />No account.<br />No AI voice.</strong>
+          <p>Just a quiet tool for turning a pile of clips into something finished.</p>
+        </div>
+      </section>
 
-<span class="code-comment"># run the desktop app</span>
-npm run tauri dev
-
-<span class="code-comment"># or build the Windows installer</span>
-npm run tauri build</code></pre>
+      <section class="closing">
+        <img class="closing-banner" src="assets/github-banner.svg" alt="Cutline banner" />
+        <div class="closing-copy">
+          <p class="eyebrow">🚀 Ship it</p>
+          <h2>Make the cut.</h2>
+          <p>Source, issues, and the 0.3.0 release notes are on GitHub.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="https://github.com/slax-software/cutline">Open the repository</a>
+            <a class="button button-ghost-light" href="https://slax-software.github.io/">This site</a>
+          </div>
         </div>
       </section>
     </main>
@@ -217,12 +196,9 @@ npm run tauri build</code></pre>
     <footer class="site-footer">
       <div class="footer-brand">
         <img src="assets/cutline-icon.svg" alt="" />
-        <div>
-          <strong>CUTLINE</strong>
-          <span>Made by Slax Software</span>
-        </div>
+        <div><strong>Cutline</strong><span>Made by Slax Software</span></div>
       </div>
-      <p>Local-first. Single-track. No accounts.</p>
+      <p>Local-first · macOS-inspired · Windows desktop</p>
       <div class="footer-links">
         <a href="https://github.com/slax-software/cutline">GitHub</a>
         <a href="https://github.com/slax-software">Slax Software</a>

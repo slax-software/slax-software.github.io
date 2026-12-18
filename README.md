@@ -1,26 +1,34 @@
 # Cutline Website
 
-A static landing page for Cutline. No build step and no external dependencies.
+Live at **https://slax-software.github.io/**
+
+The site is published from the [`slax-software.github.io`](https://github.com/slax-software/slax-software.github.io) repository. GitHub serves user sites from a repository named exactly `<username>.github.io`.
+
+## Files
+
+```text
+website/
+├── index.html
+├── styles.css
+└── assets/
+    ├── cutline-icon.svg
+    ├── cutline-ui.svg
+    ├── feature-looks.svg
+    ├── feature-timeline.svg
+    ├── feature-export.svg
+    └── github-banner.svg
+```
+
+All artwork is SVG so the site stays sharp and the repository stays text-friendly.
 
 ## Preview locally
 
-Open `website/index.html` directly, or serve the folder:
+Open `index.html` directly, or serve the folder:
 
 ```powershell
 npx serve website
 ```
 
-## Deploy with GitHub Pages
+## Publish
 
-The repository includes `.github/workflows/pages.yml`, which uploads the `website/` folder as a Pages artifact.
-
-1. Push the repository to GitHub.
-2. Open the repository **Settings → Pages**.
-3. Under **Build and deployment**, choose **GitHub Actions** as the source.
-4. Run the **Deploy website** workflow, or push a change under `website/`.
-
-GitHub Pages requires the repository to be public unless the account supports private Pages.
-
-The page links to:
-
-- `https://github.com/slax-software/cutline`
+Push the contents of `website/` to the root of the `slax-software.github.io` repository's `main` branch. GitHub Pages builds the user site automatically.
