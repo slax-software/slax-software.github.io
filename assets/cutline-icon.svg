@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Cutline mark">
+  <rect width="1024" height="1024" fill="#0b0d0e"/>
+  <circle
+    cx="512"
+    cy="512"
+    r="300"
+    fill="none"
+    stroke="#f1ede4"
+    stroke-width="104"
+    stroke-linecap="round"
+    stroke-dasharray="1445 440"
+    transform="rotate(42 512 512)"
+  />
+  <path d="M448 438 574 512 448 586Z" fill="#f1ede4"/>
+  <path d="M712 430 884 594" stroke="#df5a44" stroke-width="44" stroke-linecap="round"/>
+</svg>

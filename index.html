@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cutline is a focused desktop video editor for Windows, built with Rust, Tauri, React and FFmpeg."
+    />
+    <meta name="theme-color" content="#f0ece2" />
+    <title>Cutline — cut to the good part</title>
+    <link rel="icon" type="image/svg+xml" href="assets/cutline-icon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Cutline home">
+        <img src="assets/cutline-icon.svg" alt="" />
+        <span>CUTLINE</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#stack">Stack</a>
+        <a href="#build">Build</a>
+        <a class="nav-github" href="https://github.com/slax-software/cutline">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker">Windows desktop video editor · Rust</p>
+          <h1>Cut to<br /><em>the good part.</em></h1>
+          <p class="lede">
+            Cutline is a focused, local-first video editor for trimming, splitting, arranging,
+            previewing and exporting clips. No cloud. No timeline sprawl. No AI voice.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#build">Build locally</a>
+            <a class="button button-ghost" href="https://github.com/slax-software/cutline">View source</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>Engine</dt>
+              <dd>Rust + FFmpeg</dd>
+            </div>
+            <div>
+              <dt>Interface</dt>
+              <dd>Minimal, single-track</dd>
+            </div>
+            <div>
+              <dt>Data</dt>
+              <dd>Stays on your machine</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="app-shot">
+            <img
+              src="assets/cutline-ui.svg"
+              alt="Cutline editor showing a media library, video preview, inspector and timeline"
+            />
+            <figcaption>Single-track timeline · local media · real export</figcaption>
+          </figure>
+          <div class="timeline-motif" aria-hidden="true">
+            <span class="timeline-label">SEQUENCE 01</span>
+            <div class="timeline-clips">
+              <span class="timeline-clip clip-a"></span>
+              <span class="timeline-clip clip-b"></span>
+              <span class="timeline-clip clip-c"></span>
+              <span class="timeline-clip clip-d"></span>
+            </div>
+            <span class="timeline-playhead"></span>
+            <span class="timeline-time">00:00:07:12</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="statement">
+        <p>
+          <span>A cutter,</span>
+          not a studio.
+        </p>
+        <p class="statement-note">
+          Cutline does one job: turn a pile of clips into a clean sequence. It is intentionally
+          small, fast to learn, and honest about its scope.
+        </p>
+      </section>
+
+      <section id="features" class="section features">
+        <div class="section-heading">
+          <p class="kicker">What it does</p>
+          <h2>Four things, done properly.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <span class="feature-index">01</span>
+            <h3>Bring in the footage</h3>
+            <p>
+              Native file picker, drag-and-drop, and command-line file opening. Read duration and
+              resolution, build a thumbnail, and keep every source file in place.
+            </p>
+          </article>
+          <article class="feature">
+            <span class="feature-index">02</span>
+            <h3>Shape the cut</h3>
+            <p>
+              Trim with handles or exact time fields. Split at the playhead. Reorder, duplicate and
+              delete. Undo is always one keystroke away.
+            </p>
+          </article>
+          <article class="feature">
+            <span class="feature-index">03</span>
+            <h3>See the sequence</h3>
+            <p>
+              Preview plays the assembled timeline, not just the selected file. Scrub, step frames,
+              and inspect the source and timeline timecodes.
+            </p>
+          </article>
+          <article class="feature">
+            <span class="feature-index">04</span>
+            <h3>Render for real</h3>
+            <p>
+              The Rust backend builds an FFmpeg filter graph, normalizes every clip, generates
+              silence where needed, concatenates, and encodes MP4 or WebM.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="workflow" class="section workflow">
+        <div class="section-heading">
+          <p class="kicker">Workflow</p>
+          <h2>Import. Arrange. Export.</h2>
+        </div>
+        <ol class="workflow-list">
+          <li>
+            <span>01</span>
+            <div>
+              <h3>Import</h3>
+              <p>Choose local video files or drop them on the window. Everything stays local.</p>
+            </div>
+          </li>
+          <li>
+            <span>02</span>
+            <div>
+              <h3>Arrange</h3>
+              <p>Add clips to the sequence, trim the ends, split, and drag into order.</p>
+            </div>
+          </li>
+          <li>
+            <span>03</span>
+            <div>
+              <h3>Export</h3>
+              <p>Pick a resolution, frame rate, quality and output path. FFmpeg does the render.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="stack" class="section stack-section">
+        <div class="section-heading">
+          <p class="kicker">Under the hood</p>
+          <h2>Small surface. Real machinery.</h2>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-item">
+            <span>Rust</span>
+            <p>Export planning, audio probing, process control, project storage and window runtime.</p>
+          </div>
+          <div class="stack-item">
+            <span>Tauri 2</span>
+            <p>A native Windows shell around a small WebView interface.</p>
+          </div>
+          <div class="stack-item">
+            <span>React + TypeScript</span>
+            <p>Timeline state, undo history, preview sequencing and the minimal editor UI.</p>
+          </div>
+          <div class="stack-item">
+            <span>FFmpeg</span>
+            <p>Codec support and the actual encode. Downloaded once if it is not already installed.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="build" class="build-section">
+        <div class="build-copy">
+          <p class="kicker">Run it yourself</p>
+          <h2>Two commands.<br />One local app.</h2>
+          <p>
+            You need Rust with the MSVC target, Visual Studio Build Tools, Node.js 20+ and the
+            WebView2 runtime. The first export may download FFmpeg.
+          </p>
+          <a class="button button-light" href="https://github.com/slax-software/cutline">
+            Open the repository
+          </a>
+        </div>
+        <div class="build-terminal" aria-label="Build commands">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <strong>PowerShell</strong>
+          </div>
+          <pre><code><span class="code-comment"># install frontend dependencies</span>
+npm install
+
+<span class="code-comment"># run the desktop app</span>
+npm run tauri dev
+
+<span class="code-comment"># or build the Windows installer</span>
+npm run tauri build</code></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img src="assets/cutline-icon.svg" alt="" />
+        <div>
+          <strong>CUTLINE</strong>
+          <span>Made by Slax Software</span>
+        </div>
+      </div>
+      <p>Local-first. Single-track. No accounts.</p>
+      <div class="footer-links">
+        <a href="https://github.com/slax-software/cutline">GitHub</a>
+        <a href="https://github.com/slax-software">Slax Software</a>
+        <span>MIT © 2026</span>
+      </div>
+    </footer>
+  </body>
+</html>
